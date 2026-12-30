@@ -48,83 +48,6 @@ I enjoy working across the entire software development lifecycle, from designing
 
 ---
 
-<!-- ==================== DEVELOPER PROFILE ==================== -->
-
-## ⚡ A Little More About Me
-
-```typescript
-const deshani = {
-    name: "Deshani Palliyaguruge",
-    location: "Sri Lanka 🇱🇰",
-    role: "Full-Stack Software Engineer",
-
-    education: {
-        university: "University of Moratuwa",
-        degree: "BSc (Hons) Information Technology",
-        classification: "Second Class Upper Division"
-    },
-
-    languages: [
-        "C#", "Java", "JavaScript",
-        "TypeScript", "Python", "C"
-    ],
-
-    technologies: {
-        frontend: [
-            "React", "Next.js",
-            "Redux Toolkit", "Tailwind CSS"
-        ],
-
-        backend: [
-            "ASP.NET Core", "ADO.NET",
-            "Spring Boot", "FastAPI"
-        ],
-
-        databases: [
-            "SQL Server", "MySQL",
-            "PostgreSQL", "DynamoDB"
-        ],
-
-        cloud: ["AWS", "Azure"],
-
-        devOps: [
-            "Docker", "Kubernetes",
-            "Terraform", "GitHub Actions"
-        ],
-
-        testing: [
-            "Cypress", "Cucumber",
-            "Postman", "Allure"
-        ],
-
-        ai: [
-            "PyTorch", "Hugging Face",
-            "XLM-RoBERTa", "ByT5"
-        ]
-    },
-
-    architecture: [
-        "Microservices",
-        "RESTful APIs",
-        "Design Patterns",
-        "SOLID Principles",
-        "Object-Oriented Programming"
-    ],
-
-    interests: [
-        "Full-Stack Development",
-        "Cloud Computing",
-        "DevOps",
-        "System Design",
-        "Artificial Intelligence"
-    ],
-
-    motto: "Keep learning. Keep building. Keep improving."
-};
-```
-
----
-
 <!-- ==================== TECH STACK ==================== -->
 
 ## 💻 Tech Stack
@@ -433,14 +356,6 @@ Applied ByT5 to extract morphological suffixes from the detected words using byt
 
 <!-- ==================== GITHUB STATS ==================== -->
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deshanipalliyaguruge&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&include_all_commits=true" alt="GitHub Statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deshanipalliyaguruge&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Most Used Languages"/>
-
-</div>
 
 ### 🔥 GitHub Streak
 
@@ -448,54 +363,5 @@ Applied ByT5 to extract morphological suffixes from the detected words using byt
 <img width="75%" src="https://streak-stats.demolab.com?user=deshanipalliyaguruge&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 </p>
 
----
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
 
-## 📈 Contribution Activity
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deshanipalliyaguruge&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-<!-- ==================== TROPHIES ==================== -->
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=deshanipalliyaguruge&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies"/>
-</p>
-
----
-
-<!-- ==================== CONNECT ==================== -->
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-I'm always happy to connect with fellow developers, collaborate on interesting projects, and explore new opportunities.
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/deshani-palliyaguruge/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-<a href="https://deshaniprilakshana.vercel.app/"><img src="https://img.shields.io/badge/Visit_My_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>&nbsp;
-<a href="mailto:deshanipalliyaguruge2000@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together!;Keep+Learning.+Keep+Building.+Keep+Improving." alt="Footer Animation"/>
-
-</div>
-
----
-
-<p align="center">
-  <b>⭐ Always curious. Always learning. Always building.</b>
-</p>
-
-<p align="center">
-  Made with 💙 by Deshani Palliyaguruge
-</p>
